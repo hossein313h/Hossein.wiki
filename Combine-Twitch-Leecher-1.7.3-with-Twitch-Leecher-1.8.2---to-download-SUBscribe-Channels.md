@@ -4,11 +4,13 @@ Greetings to Mohammad the last Prophet and his generation.
 
 Hello. 
 
-After the USA internal war about presidental election 2020 results which cause to kill or ban some people inside usa in two month ago ,  some of the social media  will closed and banned by usa warcriminal regime. as a foreigner usa was not important at all for us. because all world knows usa as an emperialism and robbering system and warcreating and wildterrorism and so on. so no different between Mr T or Mr B.
+After the USA internal war about presidental election 2020 results which cause to kill or ban some people inside usa in two month ago ,  some of the social media  will closed and banned by usa warcriminal regime. 
+
+As a foreigner person which not live inside usa place ,  usa was not important at all for us. because all world knows usa as an emperialism and robbering system and warcreating and wildterrorism and so on. for example you know usa terrorist did the terror project of Iranian General Shahid Ghasem Soleimani inside Iraq with unfair wild bombing shooting although they were official guests of Iraq. so no different between Mr T or Mr B.
 
 However I just told sth about recent happened history. so read my point after this and you will understand the relation.
 
-one the direct effect of this internal usa election war was ** Twitch Leecher ** problem. 
+one of the main direct effect of this internal usa election war was ** Twitch Leecher ** problem. 
 
 I mean I was using **Twitch Leecher 1.8.1** version normally from 4 Sep 2020 , suddenly a week after that internal war this software did not work for some days because the usa regime feared that maybe the lost election users use this software to publish pictures and media about the wild police behaviour , so they refuse the softwares with bugs and we see an **error 404** not found , so I could not be able to download anything from twitch. and It waste my time. 
 
